@@ -30,7 +30,6 @@ export class CreateUserUseCase implements UseCase {
             new UserPassword(passwordHash),
             new UserCreatedAt(createdAt)
         );
-        
         return this.userRepositoryPort.save(command)
     }
 }

@@ -17,9 +17,16 @@ import { UserController } from "./user/infrastructure/adapters/input/controllers
 import { UserRoute } from "./user/infrastructure/adapters/input/routes/user.route";
 import { InMemoryUserRepository } from "./user/infrastructure/adapters/output/persistence/in-memory/in-memory-user.repository";
 import { MongoUserRepository } from "./user/infrastructure/adapters/output/persistence/mongo/mongo-user.repository";
+import { CreateEmployeeUseCase } from "./Employees/application/Use-Cases/create-employee.use-case";
+import { UpdateEmployeeUseCase } from "./Employees/application/Use-Cases/update-employee.use-case";
+import { DeleteEmployeeUseCase } from "./Employees/application/Use-Cases/Delete-employee.uses-case";
+import { EmployeedController } from "./Employees/infrastructure/Adapters/Input/controllers/employeed.controller";
+import { EmployeeRoute } from "./Employees/infrastructure/Adapters/Input/Routes/employee.routes";
+import { MongoEmployeedRepository } from "./Employees/infrastructure/Adapters/Output/persistence/mongo/Mongo.employeed.repository";
 
 const inMemoryUserRepository = new InMemoryUserRepository()
 const mongoUserRepository = new MongoUserRepository()
+const mongoEmployeeRepository= new MongoEmployeedRepository()
 
 const bcryptPasswordHasherAdapter = new BcryptPasswordHasherAdapter();
 const jwtGenerateAdapter = new JwtGenerateAdapter();
@@ -36,6 +43,9 @@ const findAllUsersUseCase = new FindAllUsersUseCase(mongoUserRepository);
 const signInUseCase = new SignInUseCase(mongoUserRepository, bcryptPasswordHasherAdapter, jwtGenerateAdapter)
 const signUpUseCase = new SignUpUseCase(mongoUserRepository, bcryptPasswordHasherAdapter)
 
+const createEmployeeUsercase= new CreateEmployeeUseCase(mongoEmployeeRepository)
+const updateEmployeeUsercase= new UpdateEmployeeUseCase(mongoEmployeeRepository)
+const deleteEmployeUsercase= new DeleteEmployeeUseCase(mongoEmployeeRepository)
 
 //* Controllers (User)
 const userController = new UserController(
@@ -52,13 +62,22 @@ const authController = new AuthController(
     signUpUseCase
 )
 
+const employeeController = new EmployeedController(
+    createEmployeeUsercase,
+    updateEmployeeUsercase,
+    deleteEmployeUsercase
+)
+
+
 //* Routes (User)
 const userRoute = new UserRoute(userController);
 
 //* Routes (Auth)
 const authRoute = new AuthRoute(authController);
 
-const factory = new FactoryRoute(userRoute, authRoute);
+const employeeRoute = new EmployeeRoute(employeeController)
+
+const factory = new FactoryRoute(userRoute, authRoute,employeeRoute);
 
 export const mongoDB = new MongoDB({
     uri: "mongodb://root:example@localhost:27017/",
