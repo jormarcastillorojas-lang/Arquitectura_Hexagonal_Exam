@@ -8,7 +8,7 @@ import { EmployeeModel } from "./models/employeed.model";
 
 export class MongoEmployeedRepository implements EmployeeRepositoryPort{
          async save(createEmployeeCommand: CreateEmployeeCommands): Promise<void> {
-                  const { LastName, FirstName ,BirthDate,Notes } = createEmployeeCommand;
+                  const { LastName, FirstName ,BirthDate,Notes,Photos } = createEmployeeCommand;
                   
                           try {
                               const employee = await EmployeeModel.create({
@@ -16,6 +16,7 @@ export class MongoEmployeedRepository implements EmployeeRepositoryPort{
                                     FirtsName: FirstName.value,
                                     BirthDate: BirthDate.value,
                                     Notes: Notes.value,
+                                    Photos: Photos.value,
 
 
                               })

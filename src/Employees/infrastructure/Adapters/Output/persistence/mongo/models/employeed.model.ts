@@ -6,6 +6,7 @@ const employeedSchema = new Schema({
      FirtsName: String,
      BirthDate: String,
      Notes: String,
+     Photos: String
 },
     { 
         timestamps: true,

@@ -10,7 +10,7 @@ export class EmployeedController {
 
     constructor(
         private readonly createEmployeeUseCase: CreateEmployeeUseCase,
-        private readonly updaEmployeeUseCase: UpdateEmployeeUseCase,
+        private readonly updateEmployeeUseCase: UpdateEmployeeUseCase,
         private readonly deleteEmployeeUseCase: DeleteEmployeeUseCase,
        
     ) { }
@@ -36,7 +36,7 @@ export class EmployeedController {
         }
 
         //* Use Case
-        this.updaEmployeeUseCase.execute(updateEmployeeRequest!)
+        this.updateEmployeeUseCase.execute(updateEmployeeRequest!)
             .then((info) => res.status(200).json(info))
             .catch((err) => Handler.error(err, res));
     }

@@ -4,6 +4,7 @@ import { EmployeeId } from "./Employee-id"
 import { EmployeFirstName } from "./FirstName"
 import { EmployeLastName } from "./LastName"
 import { EmployeeNotes } from "./Notes"
+import { EmployeePhoto } from "./Photos"
 
 
 export class Employees {
@@ -12,7 +13,9 @@ export class Employees {
          public FirstName : EmployeFirstName
          public BirthDate: EmployeeBirthDate
          public Notes: EmployeeNotes
+         public Photos: EmployeePhoto
          public CreateAt:EmployeeCreatedAt
+
          constructor(
 
           EmployeeID: EmployeeId,
@@ -20,6 +23,7 @@ export class Employees {
           FirstName : EmployeFirstName,
           BirthDate: EmployeeBirthDate,
           Notes: EmployeeNotes,
+          Photos:EmployeePhoto,
           CreatedAt:EmployeeCreatedAt
          ){
                   this.EmployeeID= EmployeeID
@@ -27,6 +31,7 @@ export class Employees {
                   this.FirstName= FirstName
                   this.BirthDate= BirthDate
                   this.Notes= Notes
+                  this.Photos= Photos
                   this.CreateAt= CreatedAt
           
          }
@@ -38,6 +43,7 @@ export class Employees {
                   FirstName : this.FirstName.value,
                   BirthDate: this.BirthDate.value,
                   Notes: this.Notes,
+                  Photos: this.Photos,
                   CreateAt: this.CreateAt
                   }
          }
