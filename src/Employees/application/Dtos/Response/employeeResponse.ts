@@ -1,10 +1,10 @@
 export class EmployeeResponse{
          constructor(
-                  public LastName: string,
-                  public FirtsName: string,
-                  public BirthDate: string,
-                  public Notes: string,
-                  public CreatedAt:Date
+                  public lastName: string,
+                  public firstName: string,
+                  public birthDate: string,
+                  public notes: string,
+                  public createdAt:Date
          ){
 
          }

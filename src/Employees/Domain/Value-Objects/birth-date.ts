@@ -14,6 +14,6 @@ export class EmployeeBirthDate {
 
          public validate(){
                   if (!this.value) throw ManagerError.badRequest("No se ha ingresado el nombre")
-                  // if (this.value.trim()) throw ManagerError.badRequest("No se ha ingresado el nombre")
+                  
          }
 }

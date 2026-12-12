@@ -1,17 +1,18 @@
-import { EmployeeBirthDate } from "../Value-Objects/BirthDate";
-import { EmployeeCreatedAt } from "../Value-Objects/Employee.created-at";
-import { EmployeeNotes } from "../Value-Objects/Notes";
-import { EmployeFirstName } from "../Value-Objects/FirstName";
-import { EmployeLastName } from "../Value-Objects/LastName";
-import { EmployeePhoto } from "../Value-Objects/Photos";
+import { EmployeeBirthDate } from "../Value-Objects/birth-date";
+import { EmployeeCreatedAt } from "../Value-Objects/employee.created-at";
+import { EmployeFirstName } from "../Value-Objects/first-name";
+import { EmployeLastName } from "../Value-Objects/last-name";
+import { EmployeeNotes } from "../Value-Objects/notes";
+import { EmployeePhoto } from "../Value-Objects/photos";
+
 
 export class CreateEmployeeCommands {
          constructor(
-                  public LastName:EmployeLastName,
-                  public FirstName: EmployeFirstName,
-                  public BirthDate: EmployeeBirthDate,
-                  public Notes: EmployeeNotes,
-                  public Photos:EmployeePhoto,
-                  public CreateAt: EmployeeCreatedAt
+                  public lastName:EmployeLastName,
+                  public firstName: EmployeFirstName,
+                  public birthDate: EmployeeBirthDate,
+                  public notes: EmployeeNotes,
+                  public photos:EmployeePhoto,
+                  public createAt: EmployeeCreatedAt
          ){}
 }

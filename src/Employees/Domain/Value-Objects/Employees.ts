@@ -1,50 +1,50 @@
-import { EmployeeBirthDate } from "./BirthDate"
-import { EmployeeCreatedAt } from "./Employee.created-at"
-import { EmployeeId } from "./Employee-id"
-import { EmployeFirstName } from "./FirstName"
-import { EmployeLastName } from "./LastName"
-import { EmployeeNotes } from "./Notes"
-import { EmployeePhoto } from "./Photos"
+import { EmployeeBirthDate } from "./birth-date"
+import { EmployeeCreatedAt } from "./employee.created-at"
+import { EmployeeId } from "./employee-id"
+import { EmployeFirstName } from "./first-name"
+import { EmployeLastName } from "./last-name"
+import { EmployeeNotes } from "./notes"
+import { EmployeePhoto } from "./photos"
 
 
 export class Employees {
-         public EmployeeID: EmployeeId
-         public LastName: EmployeLastName
-         public FirstName : EmployeFirstName
-         public BirthDate: EmployeeBirthDate
-         public Notes: EmployeeNotes
-         public Photos: EmployeePhoto
-         public CreateAt:EmployeeCreatedAt
+         public employeeid: EmployeeId
+         public lastName: EmployeLastName
+         public firstName : EmployeFirstName
+         public birthDate: EmployeeBirthDate
+         public notes: EmployeeNotes
+         public photos: EmployeePhoto
+         public createAt:EmployeeCreatedAt
 
          constructor(
 
-          EmployeeID: EmployeeId,
-          LastName: EmployeLastName,
-          FirstName : EmployeFirstName,
-          BirthDate: EmployeeBirthDate,
-          Notes: EmployeeNotes,
-          Photos:EmployeePhoto,
-          CreatedAt:EmployeeCreatedAt
+          employeeid: EmployeeId,
+          lastName: EmployeLastName,
+          firstName : EmployeFirstName,
+          birthDate: EmployeeBirthDate,
+          notes: EmployeeNotes,
+          photos:EmployeePhoto,
+          createdAt:EmployeeCreatedAt
          ){
-                  this.EmployeeID= EmployeeID
-                  this.LastName= LastName
-                  this.FirstName= FirstName
-                  this.BirthDate= BirthDate
-                  this.Notes= Notes
-                  this.Photos= Photos
-                  this.CreateAt= CreatedAt
+                  this.employeeid= employeeid
+                  this.lastName= lastName
+                  this.firstName= firstName
+                  this.birthDate= birthDate
+                  this.notes= notes
+                  this.photos= photos
+                  this.createAt= createdAt
           
          }
 
          public maptoPrimitive(){
                   return{
-                  EmployeeID: this.EmployeeID.value,
-                  LastName: this.LastName.value,
-                  FirstName : this.FirstName.value,
-                  BirthDate: this.BirthDate.value,
-                  Notes: this.Notes,
-                  Photos: this.Photos,
-                  CreateAt: this.CreateAt
+                  employeeid: this.employeeid.value,
+                  lastName: this.lastName.value,
+                  firstName : this.firstName.value,
+                  birthDate: this.birthDate.value,
+                  notes: this.notes,
+                  photos: this.photos,
+                  createAt: this.createAt
                   }
          }
 }

@@ -2,11 +2,12 @@ import { model, Schema } from "mongoose";
 
 
 const employeedSchema = new Schema({
-     LastName: String,
-     FirtsName: String,
-     BirthDate: String,
-     Notes: String,
-     Photos: String
+     id:String,
+     lastName: String,
+     firstName: String,
+     birthDate: String,
+     notes: String,
+     photos: String
 },
     { 
         timestamps: true,

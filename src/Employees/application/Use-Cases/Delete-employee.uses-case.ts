@@ -1,5 +1,5 @@
 import { EmployeeRepositoryPort } from "../../Domain/ports/output/employee.repository.port"
-import { EmployeeId } from "../../Domain/Value-Objects/Employee-id"
+import { EmployeeId } from "../../Domain/Value-Objects/employee-id"
 
 
 interface UseCase {
