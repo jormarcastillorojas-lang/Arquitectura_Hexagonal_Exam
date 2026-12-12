@@ -10,7 +10,7 @@ export class CustomerName {
     }
 
     public validate() {
-        if (!this.value || !this.value.trim()) {
+        if (!this.value || String(this.value).trim()==="") {
             throw ManagerError.badRequest("No se ha ingresado el nombre del cliente");
         }
     }

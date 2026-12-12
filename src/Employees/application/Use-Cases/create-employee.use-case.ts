@@ -5,6 +5,7 @@ import { EmployeeCreatedAt } from "../../Domain/Value-Objects/Employee.created-a
 import { EmployeFirstName } from "../../Domain/Value-Objects/FirstName";
 import { EmployeLastName } from "../../Domain/Value-Objects/LastName";
 import { EmployeeNotes } from "../../Domain/Value-Objects/Notes";
+import { EmployeePhoto } from "../../Domain/Value-Objects/Photos";
 import { CreateEmployeeRequest } from "../Dtos/Request/Create.employee.dto";
 
 
@@ -20,14 +21,16 @@ export class CreateEmployeeUseCase implements UseCase {
        ){}
 
     async execute(createEmployeeRequest:CreateEmployeeRequest): Promise<void> {
-        const { LastName, FirtsName, BirthDate, Notes,CreatedAt } = createEmployeeRequest;
+        const { lastName, firtsName, birthDate, notes,photos,createdAt } = createEmployeeRequest;
 
         const command = new CreateEmployeeCommands(
-            new EmployeLastName(LastName),
-            new EmployeFirstName (FirtsName),
-            new EmployeeBirthDate(BirthDate),
-            new EmployeeNotes(Notes),
-            new EmployeeCreatedAt(CreatedAt)
+            new EmployeLastName(lastName),
+            new EmployeFirstName (firtsName),
+            new EmployeeBirthDate(birthDate),
+            new EmployeeNotes(notes),
+            new EmployeePhoto(photos),
+            new EmployeeCreatedAt(createdAt)
+
         );
         return this.employeeRepositoryPort.save(command)
     }

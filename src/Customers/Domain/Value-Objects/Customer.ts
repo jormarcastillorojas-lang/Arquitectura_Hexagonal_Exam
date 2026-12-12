@@ -1,13 +1,13 @@
-import { CustomerAddress } from "./Address";
-import { CustomerCity } from "./City";
-import { ContactName } from "./ContactName";
-import { CustomerCountry } from "./Country";
-import { CustomerId } from "./Customer-id";
-import { CustomerCreatedAt } from "./Customer.created-at";
-import { CustomerName } from "./CustomerName";
-import { CustomerPostalCode } from "./PostalCode";
+import { CustomerAddress } from "./address";
+import { CustomerCity } from "./city";
+import { ContactName } from "./contactname";
+import { CustomerCountry } from "./country";
+import { CustomerId } from "./customer-id";
+import { CustomerCreatedAt } from "./customer.created-at";
+import { CustomerName } from "./customername";
+import { CustomerPostalCode } from "./postalcode";
 
-export class Customers {
+export class Customer {
     public id: CustomerId;
     public customerName: CustomerName;
     public contactName: ContactName;

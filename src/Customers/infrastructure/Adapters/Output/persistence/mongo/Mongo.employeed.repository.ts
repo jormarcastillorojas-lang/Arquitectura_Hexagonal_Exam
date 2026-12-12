@@ -1,7 +1,7 @@
-import { CreateEmployeeCommands } from "../../../../../Domain/commands/Create_employees.commands";
-import { UpdateEmployeeCommands } from "../../../../../Domain/commands/Update-employees.command";
-import { EmployeeRepositoryPort } from "../../../../../Domain/ports/output/employee.repository.port";
-import { EmployeeId } from "../../../../../Domain/Value-Objects/Customer-id";
+import { CreateEmployeeCommands } from "../../../../../domain/commands/create-customer.command";
+import { UpdateEmployeeCommands } from "../../../../../domain/commands/update-customer.command";
+import { EmployeeRepositoryPort } from "../../../../../domain/ports/output/customer.repository.port";
+import { EmployeeId } from "../../../../../domain/value-objects/customer-id";
 import { EmployeeModel } from "./models/employeed.model";
 
 

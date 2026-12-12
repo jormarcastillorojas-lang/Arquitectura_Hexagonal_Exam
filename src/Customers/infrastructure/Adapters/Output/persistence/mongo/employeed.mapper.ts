@@ -1,10 +1,10 @@
-import { CustomerAddress } from "../../../../../Domain/Value-Objects/Address";
-import { CustomerCity } from "../../../../../Domain/Value-Objects/City";
-import { CustomerCountry } from "../../../../../Domain/Value-Objects/Country";
-import { Customers } from "../../../../../Domain/Value-Objects/Customer";
-import { CustomerId } from "../../../../../Domain/Value-Objects/Customer-id";
-import { CustomerCreatedAt } from "../../../../../Domain/Value-Objects/Customer.created-at";
-import { CustomerPostalCode } from "../../../../../Domain/Value-Objects/PostalCode";
+import { CustomerAddress } from "../../../../../domain/value-objects/address";
+import { CustomerCity } from "../../../../../domain/value-objects/city";
+import { CustomerCountry } from "../../../../../domain/value-objects/country";
+import { Customers } from "../../../../../domain/value-objects/customer";
+import { CustomerId } from "../../../../../domain/value-objects/customer-id";
+import { CustomerCreatedAt } from "../../../../../domain/value-objects/customer.created-at";
+import { CustomerPostalCode } from "../../../../../domain/value-objects/postalcode";
 
 
 export class CustomerMapper {
