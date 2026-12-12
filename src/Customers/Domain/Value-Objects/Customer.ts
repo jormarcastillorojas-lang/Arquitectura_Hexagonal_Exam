@@ -37,7 +37,7 @@ export class Customer {
         this.createdAt= createAt
     }
 
-    public maptoPrimitive() {
+    public mapToPrimitive() {
         return {
             id: this.id.value,
             customerName: this.customerName.value,
@@ -46,7 +46,7 @@ export class Customer {
             city: this.city.value,
             postalCode: this.postalCode.value,
             country: this.country.value,
-            createdAt: this.createdAt
+            createdAt: this.createdAt.value
         };
     }
 }

@@ -1,7 +1,7 @@
 import { model, Schema } from "mongoose";
 
 
-const employeedSchema = new Schema({
+const customerSchema = new Schema({
     customerName: String,
     contactName: String,
     address: String,
@@ -15,4 +15,4 @@ const employeedSchema = new Schema({
     }
 )
 
-export const EmployeeModel = model("Employee", employeedSchema);
+export const CustomerModel = model("Customers", customerSchema);

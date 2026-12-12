@@ -2,9 +2,9 @@
 import { ManagerError } from "../../../common/errors/manager.error";
 
 export class CustomerId {
-    public value: string | number;
+    public value: string;
 
-    constructor(value: string | number) {
+    constructor(value: string) {
         this.value = value;
         this.validate();
     }
