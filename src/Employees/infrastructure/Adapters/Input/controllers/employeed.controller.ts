@@ -1,5 +1,5 @@
 import { CreateEmployeeUseCase } from "../../../../application/Use-Cases/create-employee.use-case";
-import { DeleteEmployeeUseCase } from "../../../../application/Use-Cases/Delete-employee.uses-case";
+import { DeleteEmployeeUseCase } from "../../../../application/Use-Cases/delete-employee.uses-case";
 import { UpdateEmployeeUseCase } from "../../../../application/Use-Cases/update-employee.use-case";
 import { CreateEmployeeRequest } from "../../../../application/Dtos/Request/create.employee.request";
 import { UpdateEmployeeRequest } from "../../../../application/Dtos/Request/update.employee.request";

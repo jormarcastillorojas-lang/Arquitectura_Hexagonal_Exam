@@ -19,10 +19,10 @@ import { InMemoryUserRepository } from "./user/infrastructure/adapters/output/pe
 import { MongoUserRepository } from "./user/infrastructure/adapters/output/persistence/mongo/mongo-user.repository";
 import { CreateEmployeeUseCase } from "./Employees/application/Use-Cases/create-employee.use-case";
 import { UpdateEmployeeUseCase } from "./Employees/application/Use-Cases/update-employee.use-case";
-import { DeleteEmployeeUseCase } from "./Employees/application/Use-Cases/Delete-employee.uses-case";
+import { DeleteEmployeeUseCase } from "./Employees/application/Use-Cases/delete-employee.uses-case";
 import { EmployeedController } from "./Employees/infrastructure/Adapters/Input/controllers/employeed.controller";
 import { EmployeeRoute } from "./Employees/infrastructure/Adapters/Input/Routes/employee.routes";
-import { MongoEmployeedRepository } from "./Employees/infrastructure/Adapters/Output/persistence/mongo/Mongo.employeed.repository";
+import { MongoEmployeedRepository } from "./Employees/infrastructure/Adapters/Output/persistence/mongo/mongo.employeed.repository";
 
 const inMemoryUserRepository = new InMemoryUserRepository()
 const mongoUserRepository = new MongoUserRepository()
